@@ -1,0 +1,5 @@
+#DOCTOR_ID|FIRST_NAME|LAST_NAME|SPECIALTY|PHONE|EMAIL|ROOM|IS_AVAILABLE
+101|Ahmed|Hassan|General Medicine|0551001001|ahmed.hassan@hospital.com|R101|1
+102|Fatima|Ali|Pediatrics|0551001002|fatima.ali@hospital.com|R102|1
+103|Mohamed|Omar|Cardiology|0551001003|mohamed.omar@hospital.com|R103|1
+104|Sara|Ibrahim|Dermatology|0551001004|sara.ibrahim@hospital.com|R104|1
